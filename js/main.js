@@ -7,9 +7,9 @@ document.addEventListener('DOMContentLoaded', () => {
   // ===== Typing Animation =====
   const typingEl = document.getElementById('heroTyping');
   const phrases = [
-    "I build intelligent systems and scalable web apps.",
-    "AI-Powered Full Stack Developer & Problem Solver.",
-    "Data Science • Machine Learning • Web Development.",
+    "I build scalable web apps and beautiful interfaces.",
+    "Full Stack Web Developer & Problem Solver.",
+    "React • Node.js • Spring Boot • Web Development.",
     "250+ coding problems solved and counting."
   ];
   let phraseIndex = 0, charIndex = 0, isDeleting = false;
@@ -220,43 +220,43 @@ document.addEventListener('DOMContentLoaded', () => {
   const modalClose = document.getElementById('modalClose');
 
   const projectData = {
-    blackfriday: {
-      title: 'Black Friday EDA',
-      subtitle: 'Retail Data Analytics — March 2025',
-      problem: 'Retailers struggle to understand complex purchasing patterns across diverse customer demographics during high-volume sales events like Black Friday, making it difficult to craft data-driven marketing strategies.',
-      approach: 'Performed end-to-end exploratory data analysis on the Kaggle Black Friday retail dataset. Cleaned data, handled missing values, and transformed categorical features. Applied groupby operations, statistical summaries, and advanced visualization techniques to uncover hidden patterns in customer behavior.',
-      tech: ['Python', 'Pandas', 'NumPy', 'Matplotlib', 'Seaborn', 'Kaggle'],
+    railwaychatbot: {
+      title: 'Railway Chat Bot',
+      subtitle: 'Full Stack Chatbot Application',
+      problem: 'Railway passengers need a quick, conversational way to search trains, check availability, and book tickets without navigating complex booking interfaces.',
+      approach: 'Built a full-stack chatbot application with a React 18 frontend featuring a conversational UI, quick action buttons, and smooth animations. The Node.js/Express backend handles natural language processing, train search logic, and booking management. Implemented RESTful APIs for chat, search, and booking operations.',
+      tech: ['React 18', 'Node.js', 'Express.js', 'Tailwind CSS', 'Axios', 'CORS'],
       results: [
-        'Identified key customer demographics driving purchase volume',
-        'Uncovered product-category performance trends across age groups and gender',
-        'Generated actionable business insights for marketing and sales strategy',
-        'Demonstrated strong data wrangling and visualization skills'
+        'Interactive chatbot with natural language understanding',
+        'Real-time train search between 7+ cities',
+        'Complete ticket booking flow with confirmation',
+        'Responsive modern UI with smooth animations'
       ]
     },
-    disease: {
-      title: 'Multiple Disease Prediction',
-      subtitle: 'Healthcare AI System — November 2024',
-      problem: 'Early diagnosis of multiple health conditions is often inconsistent and delayed in resource-constrained settings, leading to poor patient outcomes.',
-      approach: 'Built a multi-disease prediction system by training and evaluating machine learning models for several health conditions. Developed an interactive Streamlit web application that enables users to input clinical parameters and receive real-time predictions through a clean, user-friendly interface.',
-      tech: ['Python', 'Scikit-learn', 'Streamlit', 'Pandas', 'NumPy'],
+    airecipe: {
+      title: 'AI Recipe Agent',
+      subtitle: 'AI-Powered Recipe Generator',
+      problem: 'Home cooks often struggle to figure out what to make with available ingredients, while respecting dietary restrictions and cuisine preferences.',
+      approach: 'Developed an AI-powered recipe generation application using Django. The system takes user-provided ingredients, dietary preferences, and cuisine type as input, validates them with robust checks (including contradictory input detection and gibberish filtering), and generates personalized recipes using AI APIs.',
+      tech: ['Python', 'Django', 'AI/API Integration', 'HTML/CSS', 'JavaScript', 'SQLite'],
       results: [
-        'Improved diagnostic consistency through end-to-end ML pipeline',
-        'Practical decision-support prototype for healthcare professionals',
-        'Full-stack ML deployment with real-time prediction capability',
-        'Clean, intuitive interface for non-technical users'
+        'Smart input validation preventing contradictory and invalid inputs',
+        'AI-generated recipes tailored to user preferences',
+        'Support for multiple dietary restrictions and cuisines',
+        'Clean, intuitive user interface for recipe discovery'
       ]
     },
-    loan: {
-      title: 'Loan Eligibility Model',
-      subtitle: 'FinTech ML + BI Dashboard',
-      problem: 'Manual loan approval processes are slow, subjective, and prone to bias. Stakeholders need transparent, data-driven tools to make consistent lending decisions.',
-      approach: 'Developed a loan approval prediction system by preprocessing applicant data, engineering key financial indicators (income-to-loan ratio, total assets), and training a Random Forest classifier. Conducted comprehensive EDA to identify approval drivers. Built an interactive Power BI dashboard to visualize approval trends and applicant segmentation.',
-      tech: ['Python', 'Scikit-learn', 'Power BI', 'Pandas', 'NumPy', 'Matplotlib', 'Seaborn'],
+    bluebus: {
+      title: 'BlueBus',
+      subtitle: 'Bus Booking Management System',
+      problem: 'Bus operators and passengers need an efficient platform for route management, seat booking, and ticket issuance without manual overhead.',
+      approach: 'Built a comprehensive bus booking system with separate user and admin panels using PHP and MySQL. Users can search buses, book tickets, view booking history, and cancel bookings. Admins can manage routes, view/update bookings, and print tickets. Integrated PHPMailer for email notifications and confirmations.',
+      tech: ['PHP', 'MySQL', 'HTML/CSS', 'JavaScript', 'PHPMailer', 'AJAX'],
       results: [
-        'Accurate classification of loan approval outcomes using Random Forest',
-        'Identified key approval drivers: credit score, income level, education',
-        'Interactive BI dashboard for stakeholder decision support',
-        'End-to-end ML pipeline from data cleaning to deployment'
+        'Complete user authentication with login/signup',
+        'Admin dashboard for route and booking management',
+        'Ticket printing and email confirmation system',
+        'Responsive frontend with dynamic bus search'
       ]
     }
   };
@@ -418,15 +418,15 @@ document.addEventListener('DOMContentLoaded', () => {
     const q = question.toLowerCase();
 
     if (q.includes('skill') || q.includes('tech') || q.includes('know')) {
-      return "Jawaharbasha's key skills include:<br>• <strong>Languages:</strong> Python, Java, C++, C, JavaScript, SQL<br>• <strong>Data Science:</strong> Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Power BI<br>• <strong>Web:</strong> HTML, CSS, Spring Boot<br>• <strong>Tools:</strong> Git, Docker, VS Code, IntelliJ IDEA<br>• <strong>Core:</strong> DSA, JDBC, AI Integration, DevOps";
+      return "Jawaharbasha's key skills include:<br>• <strong>Languages:</strong> JavaScript, Python, Java, C++, C, SQL<br>• <strong>Frontend:</strong> React.js, HTML, CSS, Tailwind CSS, Responsive Design<br>• <strong>Backend:</strong> Node.js, Express, Spring Boot, Django, Flask<br>• <strong>Databases:</strong> MySQL, MongoDB<br>• <strong>Tools:</strong> Git, Docker, VS Code, IntelliJ IDEA<br>• <strong>Core:</strong> DSA, REST APIs, Authentication, DevOps";
     }
 
     if (q.includes('project') || q.includes('work') || q.includes('built')) {
-      return "Jawaharbasha has built 3 notable projects:<br>1. 📊 <strong>Black Friday EDA</strong> — Retail data analytics with Python<br>2. 🏥 <strong>Multiple Disease Prediction</strong> — ML system with Streamlit UI<br>3. 💰 <strong>Loan Eligibility Model</strong> — Random Forest + Power BI dashboard<br><br>Click on any project card above to see the full case study!";
+      return "Jawaharbasha has built 3 notable projects:<br>1. 🚂 <strong>Railway Chat Bot</strong> — Full-stack chatbot with React & Node.js<br>2. 🍳 <strong>AI Recipe Agent</strong> — AI-powered recipe generator with Django<br>3. 🚌 <strong>BlueBus</strong> — Bus booking system with PHP & MySQL<br><br>Click on any project card above to see the full case study!";
     }
 
     if (q.includes('education') || q.includes('study') || q.includes('college') || q.includes('university') || q.includes('degree')) {
-      return "🎓 <strong>B.Tech in CSE</strong> at Lovely Professional University, Phagwara (since August 2023)<br>📜 Intermediate from DAV Public School, Bhiwani — 72%<br>📜 Matriculation from DAV Public School, Bhiwani — 78%";
+      return "🎓 <strong>B.Tech in CSE</strong> at Lovely Professional University, Phagwara (since August 2023)<br>📜 Intermediate from Sarojini Vidhyalaya — 79%<br>📜 Matriculation from Sarojini Vidhyalaya — 50%";
     }
 
     if (q.includes('contact') || q.includes('reach') || q.includes('email') || q.includes('connect') || q.includes('hire')) {
@@ -434,7 +434,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     if (q.includes('certification') || q.includes('certificate') || q.includes('cert')) {
-      return "Jawaharbasha holds 3 certifications:<br>1. 🏆 DSA — iamneo Platform (Aug 2024)<br>2. 🤖 ChatGPT-4 Prompt Engineering — Infosys (Aug 2025)<br>3. 🧠 Master Generative AI & Tools — Udemy (Aug 2025)";
+      return "Jawaharbasha holds 3 certifications:<br>1. 🏆 Unlocking DSA with C — CSE Pathshala (Mar 2024)<br>2. ☁️ Oracle Cloud Infrastructure 2025 — AI Foundations Associate (Feb 2026)<br>3. 🗄️ Oracle Data Platform 2025 — Certified Foundations Associate (Mar 2026)";
     }
 
     if (q.includes('achievement') || q.includes('leetcode') || q.includes('gfg') || q.includes('geeksforgeeks') || q.includes('competitive')) {
@@ -446,7 +446,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     if (q.includes('experience') || q.includes('intern')) {
-      return "Jawaharbasha is currently a B.Tech student focused on building real-world projects. He's developed ML prediction systems, data analytics pipelines, and full-stack applications. He's actively looking for opportunities to contribute to impactful projects!";
+      return "Jawaharbasha is currently a B.Tech student focused on building real-world projects. He's developed full-stack web applications, REST APIs, and responsive frontends with modern frameworks. He's actively looking for opportunities to contribute to impactful projects!";
     }
 
     if (q.includes('resume') || q.includes('cv')) {
@@ -494,6 +494,34 @@ document.addEventListener('DOMContentLoaded', () => {
         target.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
     });
+  });
+
+  // ===== Certificate Lightbox =====
+  const certModal = document.getElementById('certModal');
+  const certModalImg = document.getElementById('certModalImg');
+  const certModalClose = document.getElementById('certModalClose');
+
+  document.querySelectorAll('.cert-card[data-cert-img]').forEach(card => {
+    card.addEventListener('click', () => {
+      const imgSrc = card.getAttribute('data-cert-img');
+      certModalImg.src = imgSrc;
+      certModal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    });
+  });
+
+  certModalClose.addEventListener('click', closeCertModal);
+  certModal.addEventListener('click', (e) => {
+    if (e.target === certModal) closeCertModal();
+  });
+
+  function closeCertModal() {
+    certModal.classList.remove('active');
+    document.body.style.overflow = '';
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && certModal.classList.contains('active')) closeCertModal();
   });
 
   // ===== Fade-in animation keyframe (added dynamically) =====

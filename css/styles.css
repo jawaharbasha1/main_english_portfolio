@@ -1504,3 +1504,76 @@ img { max-width: 100%; display: block; }
   .hero-cta { flex-direction: column; }
   .btn-primary, .btn-secondary { justify-content: center; }
 }
+
+/* ---------- Certificate Click Hint ---------- */
+.cert-click-hint {
+  font-size: 0.75rem;
+  color: var(--accent-blue);
+  margin-top: 10px;
+  opacity: 0;
+  transition: opacity var(--transition);
+  font-weight: 500;
+}
+
+.cert-card:hover .cert-click-hint {
+  opacity: 1;
+}
+
+/* ---------- Certificate Lightbox Modal ---------- */
+.cert-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  z-index: 10001;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.cert-modal-overlay.active {
+  opacity: 1;
+  pointer-events: all;
+}
+
+.cert-modal-content {
+  position: relative;
+  max-width: 90vw;
+  max-height: 90vh;
+}
+
+.cert-modal-content img {
+  max-width: 90vw;
+  max-height: 85vh;
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+  object-fit: contain;
+}
+
+.cert-modal-close {
+  position: absolute;
+  top: -16px;
+  right: -16px;
+  width: 40px;
+  height: 40px;
+  background: var(--accent-gradient);
+  border: none;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 1.4rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  transition: transform 0.2s ease;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+}
+
+.cert-modal-close:hover {
+  transform: scale(1.1);
+}
